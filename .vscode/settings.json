@@ -1,0 +1,23 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "cSpell.words": [
+        "classpath",
+        "datasource",
+        "domainmodel",
+        "Enzo",
+        "fiap",
+        "isbn",
+        "jdbc",
+        "JPQL",
+        "nullable",
+        "springdoc",
+        "springframework",
+        "tdsq"
+    ],
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.project.sourcePaths": [
+        "src/main/java",
+        "src/test/java",
+        "target/generated-sources/br"
+    ]
+}
